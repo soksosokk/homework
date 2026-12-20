@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "name": "Эвелина",
+    "username": "evelina_coffee",
+    "email": "evelina.coffee@mail.ru"
+  },
+  {
+    "id": 2,
+    "name": "Полина",
+    "username": "polina_latte",
+    "email": "polina.latte@yandex.ru"
+  },
+  {
+    "id": 3,
+    "name": "Артур",
+    "username": "artur_espresso",
+    "email": "artur.espresso@mail.ru"
+  }
+]
